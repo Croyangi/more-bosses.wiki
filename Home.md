@@ -1,9 +1,7 @@
 # Welcome to the More Bosses+ wiki!
-## About More Bosses+
-More Bosses+ is a datapack adding high quality bosses and items that blends in with vanilla Minecraft.
-### Table of Contents:
 
-* [Bosses]()
-* [Items]()
-* [Recipes]()
-* [Miscellaneous]()
+# About More Bosses+
+More Bosses+ is a datapack adding high quality bosses and items that blends in with vanilla Minecraft.
+
+# How to Play
+You can download it at [Planet Minecraft](https://www.planetminecraft.com/data-pack/more-bosses-4856008/).
