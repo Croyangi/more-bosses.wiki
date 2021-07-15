@@ -8,7 +8,7 @@ You can download it at [Planet Minecraft](https://www.planetminecraft.com/data-p
 
 **Table of Contents:**
 
-* [Bosses]
-* [Items]
-* [Recipes]
-* [Miscellaneous]
+* [Bosses]()
+* [Items]()
+* [Recipes]()
+* [Miscellaneous]()
