@@ -1,4 +1,4 @@
-Categories
+**Categories**
 
 * [Bosses]()
 * [Items]()
