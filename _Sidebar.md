@@ -1,1 +1,6 @@
-Sidebar
+Categories
+
+* [Bosses]()
+* [Items]()
+* [Recipes]()
+* [Miscellaneous]()
