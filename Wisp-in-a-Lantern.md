@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/sfLKy2Rg/output-onlinepngtools.png]]
+[[https://i.postimg.cc/BvJBNL2M/imageonline-co-transparentimage.png]]
 
 The Hive Mind is one of the ingredients to craft the Mysterious Doll.
 
