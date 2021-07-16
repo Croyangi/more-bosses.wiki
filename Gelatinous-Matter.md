@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/KYv5WdMS/slimey-spring-1-png.png]]
+[[https://i.postimg.cc/T1fCgvyK/gelatinous-matter-1-png.png]]
 
 The Gelatinous Matter is one of the ingredients to craft the Mysterious Doll.
 
