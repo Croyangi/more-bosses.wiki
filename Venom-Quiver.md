@@ -1,6 +1,6 @@
 [[https://i.postimg.cc/Jz9pQ2t5/venom-quiver-1-png.png]]
 
-The Venom Quiver is a powerful accessory that pairs well with long-ranged combat. When in Offhand, when shooting a bow, the arrow shot is tipped in Poison.
+The Venom Quiver is a powerful accessory that pairs well with long-ranged combat. When in Offhand, when shooting an arrow from a bow, the arrow shot is tipped in Poison.
 
 <details>
   <summary>How to Obtain</summary>
