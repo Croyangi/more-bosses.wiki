@@ -9,6 +9,7 @@ Dropped from the Restless Soul's loot bag
 <details>
   <summary>Miscellaneous</summary>
 On right-click, blinds the user for 5 seconds
+
 On right-click, gives the user Resistence I, Invisibility, and Speed IV
 </details>
 <details>
