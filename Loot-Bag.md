@@ -12,5 +12,5 @@ Drops 1 item on Normal Mode, 2 items on Master Mode
 </details>
 <details>
   <summary>Give Command</summary>
-/loot mb:item/<boss_name>/loot_bag
+/loot mb:item/BOSS_NAME/loot_bag
 </details>
