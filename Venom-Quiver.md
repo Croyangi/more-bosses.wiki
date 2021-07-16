@@ -1,1 +1,16 @@
-https://i.postimg.cc/rp3R41P3/pollinator-1-png.png
+[[https://i.postimg.cc/Jz9pQ2t5/venom-quiver-1-png.png]]
+
+The Venom Quiver is a powerful accessory that pairs well with long-ranged combat. When in Offhand, when shooting a bow, the arrow shot is tipped in Poison.
+
+<details>
+  <summary>How to Obtain</summary>
+Dropped from the Queen Bee's loot bag
+</details>
+<details>
+  <summary>Miscellaneous</summary>
+The tipped arrow is Poison I
+</details>
+<details>
+  <summary>Give Command</summary>
+/loot mb:item/queen_bee/venom_quiver
+</details>
