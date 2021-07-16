@@ -7,7 +7,7 @@ The Royal Jello provides a squishy companion, the Prince Slime. On right-click, 
 Dropped from the King Slime's loot bag
 </details>
 <details>
-  <summary>Technicals</summary>
+  <summary>Miscellaneous</summary>
 Teleports to the owner if no player is present within 10 blocks
 </details>
 <details>
