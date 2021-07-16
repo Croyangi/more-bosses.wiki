@@ -7,7 +7,7 @@ The Gelatinous Matter is one of the ingredients to craft the Mysterious Doll.
 Dropped from the King Slime's loot bag
 </details>
 <details>
-  <summary>Technicals</summary>
+  <summary>Miscellaneous</summary>
 Crafts the Mysterious Doll when in contact with the Hive Mind and the Possessed Skull.
 </details>
 <details>
