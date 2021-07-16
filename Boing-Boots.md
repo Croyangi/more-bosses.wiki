@@ -7,7 +7,7 @@ The Boing Boots allow the wearer to leap high into the air. When wearing, it giv
 Dropped from the King Slime's loot bag
 </details>
 <details>
-  <summary>Technicals</summary>
+  <summary>Miscellaneous</summary>
 Effect: Jump Boost IV
 </details>
 <details>
