@@ -9,6 +9,6 @@ You can download it at [Planet Minecraft](https://www.planetminecraft.com/data-p
 **Table of Contents:**
 
 * [Bosses]()
-* [Items]()
+* [Items](https://github.com/Cronodes/more-bosses/wiki/Items)
 * [Recipes]()
 * [Miscellaneous]()
