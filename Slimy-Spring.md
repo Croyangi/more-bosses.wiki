@@ -12,6 +12,5 @@ Cooldown: 15s
 </details>
 <details>
   <summary>Give Command</summary>
-```/loot mb:item/king_slime/slimy_spring
-```
+/loot mb:item/king_slime/slimy_spring
 </details>
