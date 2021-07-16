@@ -7,7 +7,7 @@ The Slimy Spring is a useful weapon. On right-click, it flings enemies high into
 Dropped from the King Slime's loot bag
 </details>
 <details>
-  <summary>Technicals</summary>
+  <summary>Miscellaneous</summary>
 Cooldown: 15s
 </details>
 <details>
