@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/KYv5WdMS/slimey-spring-1-png.png]]
+[[https://i.postimg.cc/5ysqzYdr/pulling-0-1-png.png]]
 
 The Slime Bow is great for long-range combat. On use, the arrow shot flies further.
 
