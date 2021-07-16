@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/KYv5WdMS/slimey-spring-1-png.png]]
+[[https://i.postimg.cc/4xdVDxkf/boing-boots-1-png.png]]
 
 The Boing Boots allow the wearer to leap high into the air. When wearing, it gives Jump Boost IV.
 
