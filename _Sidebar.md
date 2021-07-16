@@ -1,6 +1,6 @@
 **Categories**
 
 * [Bosses]()
-* [Items]()
+* [Items](https://github.com/Cronodes/more-bosses/wiki/Items)
 * [Recipes]()
 * [Miscellaneous]()
