@@ -1,6 +1,6 @@
 [[https://i.postimg.cc/59QKXzgC/imageonline-co-transparentimage.png]]
 
-The Wisp in a Lantern is true to its name; summons a ghostly wisp. On right-click, it summons/despawns Wispy.
+The Wisp in a Lantern is true to its name, it releases a ghostly wisp. On right-click, it summons/despawns Wispy.
 
 <details>
   <summary>How to Obtain</summary>
