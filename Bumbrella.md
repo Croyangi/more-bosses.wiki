@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/wjMmBXcK/imageonline-co-transparentimage-1.png]]
+[[https://i.postimg.cc/Vk0kTDWN/imageonline-co-transparentimage-1.png]]
 
 The Bumbrella is an easy way to travel downwards. When holding, it slows down the fall of the user.
 
