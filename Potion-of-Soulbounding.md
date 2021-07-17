@@ -10,6 +10,7 @@ Dropped from the Restless Soul's loot bag
 </details>
 <details>
   <summary>Miscellaneous</summary>
+
 Ability Duration: 5m
 
 The effect doesn't clear on death, the only way to clear it is with Milk
