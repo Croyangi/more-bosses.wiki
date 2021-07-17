@@ -1,16 +1,19 @@
 [[https://i.postimg.cc/rs4n0d6c/inactive.png]] [[https://i.postimg.cc/85jnGKt7/active.png]]
 
-The Possessed Skull is one of the ingredients to craft the Mysterious Doll.
+The Shattered Mirror is a unique mirror capable of absorbing souls. When holding and killing Wither Skeletons, it charges the mirror.
+Once charging it 10 times, it fully powers the mirror, changing it to its "Charged" variant.
+
+The Charged Shattered Mirror contains the souls of the damned. On right-click, it summons the Restless Soul.
 
 <details>
   <summary>How to Obtain</summary>
-Dropped from the Restless Soul's loot bag
+image does here 😳
 </details>
 <details>
   <summary>Miscellaneous</summary>
-Crafts the Mysterious Doll when in contact with the Gelatinous Matter and the Hive Mind.
+
 </details>
 <details>
   <summary>Give Command</summary>
-/loot mb:item/restless_soul/possessed_skull
+/loot mb:item/restless_soul/shattered_mirror_active
 </details>
