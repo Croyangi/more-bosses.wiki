@@ -15,6 +15,5 @@ Effect: Slow Falling I
 ```
 
 /loot mb:item/queen_bee/bumbrella
-
 ```
 </details>
