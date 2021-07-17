@@ -8,6 +8,7 @@ Dropped from the Restless Soul's loot bag
 </details>
 <details>
   <summary>Miscellaneous</summary>
+
 When killing a mob, it gives Speed I and Regeneration II
 
 When holding, gives a small passive speed boost
