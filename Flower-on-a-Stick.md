@@ -9,6 +9,12 @@ Dropped from the Queen Bee's loot bag
 <details>
   <summary>Miscellaneous</summary>
 Travels 4 blocks per second
+
+On right-click, grants the advancement, "Flight of the Bumblebee"
+
+On right-click with a 2% chance, summons the Cool Bee Mount
+
+On right-click with a 2% chance, grants the advancement, "Bad to the Bee"
 </details>
 <details>
   <summary>Give Command</summary>
