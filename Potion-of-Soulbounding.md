@@ -2,6 +2,8 @@
 
 The Potion of Soulbounding is a wispy concoction, allowing the user to unbind their soul temporarily. On consumption, saves the user's location and teleports them back after 5 minutes.
 
+
+
 <details>
   <summary>How to Obtain</summary>
 Dropped from the Restless Soul's loot bag
@@ -9,6 +11,8 @@ Dropped from the Restless Soul's loot bag
 <details>
   <summary>Miscellaneous</summary>
 Ability Duration: 5m
+
+The effect doesn't clear on death, the only way to clear it is with Milk
 </details>
 <details>
   <summary>Give Command</summary>
