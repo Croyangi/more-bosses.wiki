@@ -10,6 +10,7 @@ This page lists every item in this datapack.
 * [Slime Bow](https://github.com/Cronodes/more-bosses/wiki/Slime-Bow)
 * [Slimy Spring](https://github.com/Cronodes/more-bosses/wiki/Slimy-Spring)
 
+
 **Queen Bee:**
 * [Pollinator](https://github.com/Cronodes/more-bosses/wiki/Pollinator)
 * [Venom Quiver](https://github.com/Cronodes/more-bosses/wiki/Venom-Quiver)
