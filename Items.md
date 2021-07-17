@@ -31,7 +31,7 @@ This page lists every item in this datapack.
 * [Hive Rattle](https://github.com/Cronodes/more-bosses/wiki/Hive-Rattle) (Released on v0.8.0)
 
 **Herobrine:**
-* [Mysterious Doll](https://github.com/Cronodes/more-bosses/wiki/Hive-Rattle) (Released on v0.8.0)
-* [Staff of Smiting](https://github.com/Cronodes/more-bosses/wiki/Hive-Rattle) (Released on v0.8.0)
-* [Blink](https://github.com/Cronodes/more-bosses/wiki/Hive-Rattle) (Released on v0.8.0)
-* [Voodoo Doll](https://github.com/Cronodes/more-bosses/wiki/Hive-Rattle) (Released on v0.8.0)
+* [Mysterious Doll](https://github.com/Cronodes/more-bosses/wiki/Page-Incomplete) (Released on v0.8.0)
+* [Staff of Smiting](https://github.com/Cronodes/more-bosses/wiki/Page-Incomplete) (Released on v0.8.0)
+* [Blink](https://github.com/Cronodes/more-bosses/wiki/Page-Incomplete) (Released on v0.8.0)
+* [Voodoo Doll](https://github.com/Cronodes/more-bosses/wiki/Page-Incomplete) (Released on v0.8.0)
