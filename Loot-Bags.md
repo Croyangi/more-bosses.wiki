@@ -2,7 +2,7 @@
 
 Loot Bags keep all boss drops nice and tidy, each decorated with its own theme. On right-click, drops a randomly selected item from the boss's drops.
 
-They also can't be picked up by other players, you get your very own!
+They also can't be picked up by other players, a great solution for those thieving friends.
 
 <details>
   <summary>How to Obtain</summary>
