@@ -2,6 +2,8 @@
 
 Loot Bags keep all boss drops nice and tidy. On right-click, drops a random item from the boss at the player's feet.
 
+Loot Bags also can't be picked up by other players, you get your very own!
+
 <details>
   <summary>How to Obtain</summary>
 Dropped from every boss
@@ -9,6 +11,8 @@ Dropped from every boss
 <details>
   <summary>Miscellaneous</summary>
 Drops 1 item on Normal Mode, 2 items on Master Mode
+
+Loot Bags only drop equal to the amount of people who attacked the boss
 </details>
 <details>
   <summary>Give Command</summary>
