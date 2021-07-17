@@ -12,9 +12,7 @@ Travels 4 blocks per second
 
 On right-click, grants the advancement, "Flight of the Bumblebee"
 
-On right-click with a 2% chance, summons the Cool Bee Mount
-
-When summoning the Cool Bee Mount, grants the advancement, "Bad to the Bee"
+On right-click with a 2% chance, summons the Cool Bee Mount and grants the advancement, "Bad to the Bee"
 </details>
 <details>
   <summary>Give Command</summary>
