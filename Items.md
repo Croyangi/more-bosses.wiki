@@ -16,6 +16,6 @@ This page lists every item in this datapack.
 * [Hive Mind](https://github.com/Cronodes/more-bosses/wiki/Hive-Mind)
 * [Bruce](https://github.com/Cronodes/more-bosses/wiki/Bruce)
 * [Rattled Hive](https://github.com/Cronodes/more-bosses/wiki/Rattled-Hive)
-* [Mysterious Script](https://github.com/Cronodes/more-bosses/wiki/Mysterious Script)
+* [Mysterious Script](https://github.com/Cronodes/more-bosses/wiki/Mysterious-Script)
 * [Flower on a Stick](https://github.com/Cronodes/more-bosses/wiki/Flower-on-a-Stick)
-* [Hive Rattle](https://github.com/Cronodes/more-bosses/wiki/Hive Rattle)
+* [Hive Rattle](https://github.com/Cronodes/more-bosses/wiki/Hive-Rattle)
