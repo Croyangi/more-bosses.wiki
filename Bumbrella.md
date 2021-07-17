@@ -13,7 +13,6 @@ Effect: Slow Falling I
 <details>
   <summary>Give Command</summary>
 ```
-/loot mb:item/queen_bee/bumbrella
 
-```
+/loot mb:item/queen_bee/bumbrella```
 </details>
