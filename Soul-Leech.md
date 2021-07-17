@@ -11,9 +11,9 @@ Dropped from the Restless Soul's loot bag
 
 Cooldown: 20s
 
-Ability time: 5s
+Ability Duration: 5s
 
-Ability radius: 1-5 blocks
+Ability Radius: 1-5 blocks
 
 Effect: Wither I
 </details>
