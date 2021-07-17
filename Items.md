@@ -23,9 +23,9 @@ This page lists every item in this datapack.
 **Rattled Hive:**
 * [Potion of Soulbounding](https://github.com/Cronodes/more-bosses/wiki/Potion-of-Soulbounding)
 * [Soul Leech](https://github.com/Cronodes/more-bosses/wiki/Soul-Leech)
-* [Shattered Mirror](https://github.com/Cronodes/more-bosses/wiki/Shattered Mirror)
-* [Possessed Skull](https://github.com/Cronodes/more-bosses/wiki/Possessed Skull)
-* [Spirit Blade](https://github.com/Cronodes/more-bosses/wiki/Spirit Blade)
+* [Shattered Mirror](https://github.com/Cronodes/more-bosses/wiki/Shattered-Mirror)
+* [Possessed Skull](https://github.com/Cronodes/more-bosses/wiki/Possessed-Skull)
+* [Spirit Blade](https://github.com/Cronodes/more-bosses/wiki/Spirit-Blade)
 * [Etherealm](https://github.com/Cronodes/more-bosses/wiki/Etherealm)
 * [Cursed Calcium](https://github.com/Cronodes/more-bosses/wiki/Cursed-Calcium)
 * [Wisp in a Lantern](https://github.com/Cronodes/more-bosses/wiki/Wisp-in-a-Lantern)
