@@ -1,6 +1,6 @@
 [[https://i.postimg.cc/63H1JLBH/flower-on-a-stick-1-png.png]]
 
-Who needs an elytra? The Flower on a Stick is a buzzy mount that you can ride. On right-click, it summons/despawns the Bee Mount. Pilot your bee while holding the Flower on a Stick, point and fly!
+Who needs an elytra? The Flower on a Stick summons a buzzy mount that you can ride. On right-click, it summons/despawns the Bee Mount. Pilot your bee while holding the Flower on a Stick, point and fly!
 
 <details>
   <summary>How to Obtain</summary>
