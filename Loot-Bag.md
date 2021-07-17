@@ -1,6 +1,6 @@
 [[https://i.postimg.cc/qMmjhYp7/loot-bag-1-png.png]] [[https://i.postimg.cc/3xYgCBf4/queen-loot-bag.png]] [[https://i.postimg.cc/8CnMGVpM/restless-loot-bag.png]]
 
-Loot Bags keep all boss drops nice and tidy. On right-click, drops a random item from the boss at the player's feet.
+Loot Bags keep all boss drops nice and tidy. On right-click, drops a random item from the boss.
 
 They also can't be picked up by other players, you get your very own!
 
