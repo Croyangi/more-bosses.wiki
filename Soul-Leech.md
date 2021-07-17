@@ -8,14 +8,10 @@ Dropped from the Restless Soul's loot bag
 </details>
 <details>
   <summary>Miscellaneous</summary>
-Cooldown: 20s
-
-
-Ability time: 5s
-
-Ability radius: 1-5 blocks
-
-Effect: Wither I
+* Cooldown: 20s
+* Ability time: 5s
+* Ability radius: 1-5 blocks
+* Effect: Wither I
 </details>
 <details>
   <summary>Give Command</summary>
