@@ -15,11 +15,11 @@ Use the Royal Crown
 <details>
   <summary>King Slime</summary>
 
-Health: 100 Hearts
+Health: 100 Hearts/150 Hearts
 
-Attack Damage: 1 Heart
+Attack Damage: 1 Heart/2 Hearts
 
-Knockback Resistance: 50%
+Knockback Resistance: 50%/70%
 </details>
 
 <details>
