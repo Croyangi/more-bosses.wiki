@@ -39,7 +39,7 @@ Knockback Resistance: 50%/70%
 <details>
   <summary>Guide</summary>
 
-* The King Slime is too large to even approach, the only way to damage him is by long-range. Luckily, Minion Slimes drop slimes and arrows, excellent for restocking supplies.
+* The King Slime is too large to even approach, the only way to damage him is by long-range. Luckily, Minion Slimes drop arrows, excellent for restocking supplies.
 
 * The King Slime heals over time, so consistent damage is key.
 
