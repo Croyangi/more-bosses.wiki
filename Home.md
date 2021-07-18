@@ -8,7 +8,7 @@ You can download it at [Planet Minecraft](https://www.planetminecraft.com/data-p
 
 **Table of Contents:**
 
-* [Bosses]()
+* [Bosses](https://github.com/Cronodes/more-bosses/wiki/Page-Incomplete)
 * [Items](https://github.com/Cronodes/more-bosses/wiki/Items)
-* [Recipes]()
-* [Miscellaneous]()
+* [Recipes](https://github.com/Cronodes/more-bosses/wiki/Page-Incomplete)
+* [Miscellaneous](https://github.com/Cronodes/more-bosses/wiki/Page-Incomplete)
