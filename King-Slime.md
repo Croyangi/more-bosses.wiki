@@ -11,3 +11,22 @@ Use the Royal Crown
   <summary>Summon Command</summary>
 /function mb:boss/king_slime/technical/summon
 </details>
+
+<details>
+  <summary>Boss Info</summary>
+
+<details>
+  <summary>Boss Info</summary>
+
+</details>
+
+<details>
+  <summary>Boss Info</summary>
+
+</details>
+
+<details>
+  <summary>Boss Info</summary>
+
+</details>
+</details>
