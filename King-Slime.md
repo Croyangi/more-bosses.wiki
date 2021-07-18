@@ -39,15 +39,11 @@ Knockback Resistance: 50%/70%
 <details>
   <summary>Guide</summary>
 
-* The King Slime is too large to even approach, the only way to damage him is by long-range.
-
-Luckily, Minion Slimes drop slimes and arrows, excellent for restocking supplies.
+* The King Slime is too large to even approach, the only way to damage him is by long-range. Luckily, Minion Slimes drop slimes and arrows, excellent for restocking supplies.
 
 * The King Slime heals over time, so consistent damage is key.
 
-* Unlike other bosses, the King Slime's minions should be avoided. 
-
-The only minions you should kill are the Springy Slimes.
+* Unlike other bosses, the King Slime's minions should be avoided. The only minions you should kill are the Springy Slimes.
 
 * Movement is key, you can easily get locked into a combo by the King Slime.
 
