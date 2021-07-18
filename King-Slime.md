@@ -14,10 +14,12 @@ Use the Royal Crown
 
 <details>
   <summary>Boss Info</summary>
- 
+
+
 <details>
   <summary>Normal Mode</summary>
- 
+
+
 <details>
   <summary>King Slime</summary>
 
