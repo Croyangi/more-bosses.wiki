@@ -13,10 +13,6 @@ Use the Royal Crown
 </details>
 
 <details>
-  <summary>Boss Info</summary>
-<details>
-  <summary>Normal Mode</summary>
-<details>
   <summary>King Slime</summary>
 
 Health: 100 Hearts
@@ -25,19 +21,39 @@ Attack Damage: 1 Heart
 
 Knockback Resistance: 50%
 </details>
+
 <details>
   <summary>Attacks</summary>
 
-* Minion Slimes: Spawns 3 Minion Slimes of varying sizes every 20 seconds
+* Minion Slimes: Spawns 3 Minion Slimes of varying sizes
 
-* Springy Slimes: Spawns a very jumpy Springy Slime every 20 seconds
+* Springy Slimes: Spawns a very jumpy Springy Slime
 
-* Heal: The King Slime heals 5 hearts every 20 seconds
+* Heal: The King Slime heals 5 hearts
 
-* Leap: The King Slime leaps every 10 seconds
+* Leap: The King Slime leaps
 
-* Shrink and Expand: The King Slime shrinks down, expanding at the nearest player's location every 15 seconds
+* Shrink and Expand: The King Slime shrinks down, expanding at the nearest player's location
 </details>
+
+<details>
+  <summary>Guide</summary>
+
+* The King Slime is too large to even approach, the only way to damage him is by long-range.
+
+Luckily, Minion Slimes drop slimes and arrows, excellent for restocking supplies.
+
+* The King Slime heals over time, so consistent damage is key.
+
+* Unlike other bosses, the King Slime's minions should be avoided. 
+
+The only minions you should kill are the Springy Slimes.
+
+* Movement is key, you can easily get locked into a combo by the King Slime.
+
+* Make sure to prepare an open space to fight in, being cornered is a death sentence.
+
+
 </details>
-</details>
+
 </details>
