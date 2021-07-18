@@ -6,6 +6,7 @@ Formed from a cluster of slimes into a slimy amalgamation, the King Slime is the
   <summary>How to Summon</summary>
 Use the Royal Crown
 </details>
+
 <details>
   <summary>Summon Command</summary>
 /function mb:boss/king_slime/technical/summon
