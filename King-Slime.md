@@ -16,17 +16,16 @@ Use the Royal Crown
   <summary>Boss Info</summary>
 
 <details>
-  <summary>Boss Info</summary>
-
-</details>
+  <summary>Normal Mode</summary>
 
 <details>
-  <summary>Boss Info</summary>
+  <summary>King Slime</summary>
+Health: 100 Hearts
 
+Attack Damage: 1 Heart
 </details>
 
-<details>
-  <summary>Boss Info</summary>
+</details>
 
 </details>
 </details>
