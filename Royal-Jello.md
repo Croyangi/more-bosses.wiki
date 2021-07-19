@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/0Qqf110V/full-1-png.png]]
+[[https://i.postimg.cc/fycDR8FY/full-1-png.png]]
 
 The Royal Jello provides a squishy companion, the Prince Slime. On right-click, summons/despawns the Prince Slime.
 
