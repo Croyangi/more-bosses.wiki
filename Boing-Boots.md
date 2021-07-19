@@ -4,7 +4,8 @@ The Boing Boots allow the wearer to leap high into the air. When wearing, it giv
 
 <details>
   <summary>How to Obtain</summary>
-Dropped from the King Slime's loot bag
+
+Dropped from the King Slime's [Loot Bag](https://github.com/Cronodes/more-bosses/wiki/Loot-Bag).
 </details>
 <details>
   <summary>Miscellaneous</summary>
