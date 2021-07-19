@@ -5,7 +5,7 @@ The Gelatinous Matter is one of the ingredients to craft the [Mysterious Doll](h
 <details>
   <summary>How to Obtain</summary>
 
-Dropped from the King Slime's [Loot Bag][Loot Bag](https://github.com/Cronodes/more-bosses/wiki/Loot-Bag)
+Dropped from the King Slime's [Loot Bag](https://github.com/Cronodes/more-bosses/wiki/Loot-Bag)
 </details>
 <details>
   <summary>Miscellaneous</summary>
