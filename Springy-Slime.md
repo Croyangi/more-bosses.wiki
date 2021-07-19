@@ -4,7 +4,8 @@ Literally just a slime, but more annoying? The Springy Slime is a leaping maniac
 
 <details>
   <summary>How to Summon</summary>
-Summoned from the King Slime
+
+Summoned from the [King Slime](https://github.com/Cronodes/more-bosses/wiki/King-Slime)
 </details>
 
 <details>
