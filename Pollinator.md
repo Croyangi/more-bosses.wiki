@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/rp3R41P3/pollinator-1-png.png]]
+[[https://i.postimg.cc/sgZG4rtc/pollinator-1-png.png]]
 
 The Pollinator is an excellent team supportive item. On right-click, summons a ring of healing, regenerating anyone inside.
 
