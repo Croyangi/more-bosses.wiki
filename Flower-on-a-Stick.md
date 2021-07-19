@@ -4,7 +4,8 @@ Who needs an elytra? The Flower on a Stick summons a buzzy mount that you can ri
 
 <details>
   <summary>How to Obtain</summary>
-Dropped from the Queen Bee's loot bag
+
+Dropped from the Queen Bee's [Loot Bag][Loot Bag](https://github.com/Cronodes/more-bosses/wiki/Loot-Bag)
 </details>
 <details>
   <summary>Miscellaneous</summary>
