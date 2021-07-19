@@ -3,10 +3,11 @@
 The Shattered Mirror is a unique mirror capable of absorbing souls. When holding and killing Wither Skeletons, it charges the mirror.
 Once charging it 10 times, it fully powers the mirror, changing it to it's "Active" variant.
 
-The Active Shattered Mirror contains the souls of the damned. On right-click, it summons the Restless Soul.
+The Active Shattered Mirror contains the souls of the damned. On right-click, it summons the [Restless Soul](https://github.com/Cronodes/more-bosses/wiki/Restless-Soul).
 
 <details>
   <summary>How to Obtain</summary>
+
 image does here 😳
 </details>
 <details>
