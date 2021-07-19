@@ -1,6 +1,6 @@
 [[https://i.postimg.cc/1XJ3sWb4/rattled-hive-1-png.png]]
 
-The Hive Rattle summons the one and only, Bruce, but with a tophat? On right-click, it summons/despawns Bruce.
+The Hive Rattle summons the one and only, [Bruce](https://github.com/Cronodes/more-bosses/wiki/Bruce), but with a tophat? On right-click, it summons/despawns Bruce.
 
 <details>
   <summary>How to Obtain</summary>
