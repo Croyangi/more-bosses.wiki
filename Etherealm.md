@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/J4PpgQ4S/etherealm.png]]
+[[https://i.postimg.cc/Nj0r9XxW/etherealm.png]]
 
 The Etherealm is a bit of a niche item, excelling in specific situations. On right-click, blinds the user and gives powerful effects temporarily.
 
