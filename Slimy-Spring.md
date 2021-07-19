@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/wx2kZPyk/slimy-spring-1-png.png]]
+[[https://i.postimg.cc/bNqjRHWF/slimy-spring-1-png.png]]
 
 The Slimy Spring is a useful weapon. On right-click, it flings enemies high into the air, and them eventually crashing down.
 
