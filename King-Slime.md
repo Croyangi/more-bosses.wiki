@@ -14,7 +14,7 @@ Use the Royal Crown
 </details>
 
 <details>
-  <summary>King Slime</summary>
+  <summary>Miscellaneous</summary>
 
 Health: 100 Hearts/150 Hearts
 
