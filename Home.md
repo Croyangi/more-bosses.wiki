@@ -10,6 +10,6 @@ You can download it at [Planet Minecraft](https://www.planetminecraft.com/data-p
 
 * [Bosses](https://github.com/Cronodes/more-bosses/wiki/Page-Incomplete)
 * [Items](https://github.com/Cronodes/more-bosses/wiki/Items)
-* [Entities](https://github.com/Cronodes/more-bosses/wiki/Page-Incomplete)
+* [Entities](https://github.com/Cronodes/more-bosses/wiki/Entities)
 * [Recipes](https://github.com/Cronodes/more-bosses/wiki/Page-Incomplete)
 * [Miscellaneous](https://github.com/Cronodes/more-bosses/wiki/Page-Incomplete)
