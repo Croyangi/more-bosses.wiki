@@ -4,7 +4,8 @@ The Etherealm is a bit of a niche item, excelling in specific situations. On rig
 
 <details>
   <summary>How to Obtain</summary>
-Dropped from the Restless Soul's loot bag
+
+Dropped from the Restless Soul's [Loot Bag](https://github.com/Cronodes/more-bosses/wiki/Loot-Bag)
 </details>
 <details>
   <summary>Miscellaneous</summary>
