@@ -10,6 +10,6 @@ This page lists every entity in this datapack.
 * [Wispy](https://github.com/Cronodes/more-bosses/wiki/Wispy) (Released on v0.8.0)
 
 **Queen Bee:**
-* [Sir-Bruce](https://github.com/Cronodes/more-bosses/wiki/Sir-Bruce) (Released on v0.8.0)
+* [Sir Bruce](https://github.com/Cronodes/more-bosses/wiki/Sir-Bruce) (Released on v0.8.0)
 
 **Herobrine:**
