@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/qMmjhYp7/loot-bag-1-png.png]] [[https://i.postimg.cc/3xYgCBf4/queen-loot-bag.png]] [[https://i.postimg.cc/8CnMGVpM/restless-loot-bag.png]]
+[[https://i.postimg.cc/7Z7rNsX7/loot-bag-1-png.png]] [[https://i.postimg.cc/pTVNR2vY/queen-loot-bag.png]] [[https://i.postimg.cc/3NWP0ndk/restless-loot-bag.png]]
 
 Loot Bags keep all boss drops nice and tidy, each decorated with its own theme. On right-click, drops a randomly selected item from the boss's drops.
 
