@@ -4,6 +4,7 @@ Literally just a slime. An offspring of the [King Slime](https://github.com/Cron
 
 <details>
   <summary>How to Summon</summary>
+
 Summoned from the [King Slime](https://github.com/Cronodes/more-bosses/wiki/King-Slime)
 </details>
 
