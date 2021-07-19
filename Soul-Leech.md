@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/KvzhzfjD/soul-leech.png]]
+[[https://i.postimg.cc/3N7znYSD/soul-leech.png]]
 
 The Soul Leech is a powerful tome that can suck the living souls out of enemies. On right-click, gives Wither to nearby mobs.
 
