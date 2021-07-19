@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/1XJ3sWb4/rattled-hive-1-png.png]]
+[[https://i.postimg.cc/sx5GRdrz/bee-full-1-png.png]]
 
 The Hive Rattle summons the one and only, [Sir Bruce](https://github.com/Cronodes/more-bosses/wiki/Sir-Bruce), but with a tophat? On right-click, it summons/despawns Bruce.
 
