@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/qRxHtZ2j/cursed-calcium.png]]
+[[https://i.postimg.cc/vTdVcSPz/cursed-calcium.png]]
 
 Calcium straight from the Restless Soul. Looks cursed, probably shouldn't eat it. Seriously, don't.
 
