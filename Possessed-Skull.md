@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/6qPjTdbM/possessed-skull.png]]
+[[https://i.postimg.cc/C1wZ0fdP/possessed-skull.png]]
 
 The Possessed Skull is one of the ingredients to craft the Mysterious Doll.
 
