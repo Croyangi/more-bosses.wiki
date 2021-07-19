@@ -1,6 +1,6 @@
 [[https://i.postimg.cc/FRzSMLYy/bruce-1-png.png]]
 
-Bruce is a harmless bee larva dropped from Bee Nests. It is the ingredient to the [Rattled Hive]https://github.com/Cronodes/more-bosses/wiki/Rattled-Hive).
+Bruce is a harmless bee larva dropped from Bee Nests. It is the ingredient to the [Rattled Hive](https://github.com/Cronodes/more-bosses/wiki/Rattled-Hive).
 
 <details>
   <summary>How to Obtain</summary>
