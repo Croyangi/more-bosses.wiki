@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/GhBg14Wx/slime.png]]
+[[https://i.postimg.cc/J09dD8fF/minion-slime.png]]
 
 Literally just a slime. An offspring of the King Slime, his loyal minions are at his disposal.
 
