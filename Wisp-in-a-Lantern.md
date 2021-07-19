@@ -1,6 +1,6 @@
 [[https://i.postimg.cc/9FgNqdh9/imageonline-co-transparentimage.png]]
 
-The Wisp in a Lantern is true to its name, it contains a... wisp in a lantern. On right-click, it summons/despawns Wispy.
+The Wisp in a Lantern is true to its name, it contains a... wisp in a lantern. On right-click, it summons/despawns [Wispy](https://github.com/Cronodes/more-bosses/wiki/Wispy).
 
 <details>
   <summary>How to Obtain</summary>
