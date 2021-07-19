@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/SKXvF1ZJ/soulbound-potion.png]]
+[[https://i.postimg.cc/FRnh6fSJ/soulbound-potion.png]]
 
 The Potion of Soulbounding is a wispy concoction, allowing the user to unbind their soul temporarily. On consumption, saves the user's location and teleports them back after 5 minutes.
 
