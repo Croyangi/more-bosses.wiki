@@ -4,10 +4,12 @@ The Slimy Spring is a useful weapon. On right-click, it flings enemies high into
 
 <details>
   <summary>How to Obtain</summary>
-Dropped from the King Slime's loot bag
+
+Dropped from the King Slime's [Loot Bag](https://github.com/Cronodes/more-bosses/wiki/Loot-Bag)
 </details>
 <details>
   <summary>Miscellaneous</summary>
+
 Cooldown: 15s
 </details>
 <details>
