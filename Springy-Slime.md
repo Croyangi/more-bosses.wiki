@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/GhBg14Wx/slime.png]]
+[[https://i.postimg.cc/J09dD8fF/minion-slime.png]]
 
 Literally just a slime, but more annoying? The Springy Slime is a leaping maniac, at the cost of a sturdy defense.
 
