@@ -1,5 +1,5 @@
 [[https://i.postimg.cc/JhVMVVtP/king-slime.png]]
-[[https://i.postimg.cc/1XSRZxtp/normal-bossbar.png]]
+[[https://i.postimg.cc/mDT4kYY9/king-slime-bossbar.png]]
 
 Formed from a cluster of slimes into a slimy amalgamation, the King Slime is the highest of ranking within the Slime Kingdom. An overused boss idea, but a classic.
 
