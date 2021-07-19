@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/kM8KxH9c/bruce-1-png.png]]
+[[https://i.postimg.cc/FRzSMLYy/bruce-1-png.png]]
 
 Bruce is a harmless bee larva dropped from Bee Nests. It is the ingredient to the Rattled Hive.
 
