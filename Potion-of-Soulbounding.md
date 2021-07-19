@@ -6,7 +6,8 @@ The Potion of Soulbounding is a wispy concoction, allowing the user to unbind th
 
 <details>
   <summary>How to Obtain</summary>
-Dropped from the Restless Soul's loot bag
+
+Dropped from the Restless Soul's [Loot Bag](https://github.com/Cronodes/more-bosses/wiki/Loot-Bag)
 </details>
 <details>
   <summary>Miscellaneous</summary>
