@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/LsrCD66X/spirit-blade.png]]
+[[https://i.postimg.cc/xTfWmjNw/spirit-blade.png]]
 
 The Spirit Blade provides great utility during fights, as well as a passive speed boost. When killing a mob with the Spirit Blade, gives a small speed and health boost.
 
