@@ -10,7 +10,7 @@ Dropped from the King Slime's [Loot Bag](https://github.com/Cronodes/more-bosses
 <details>
   <summary>Miscellaneous</summary>
 
-Crafts the [Mysterious Doll][Loot Bag](https://github.com/Cronodes/more-bosses/wiki/Mysterious-Doll) when in contact with the [Hive Mind](https://github.com/Cronodes/more-bosses/wiki/Hive-Mind) and the [Possessed Skull][Loot Bag](https://github.com/Cronodes/more-bosses/wiki/Possessed-Skull)
+Crafts the [Mysterious Doll](https://github.com/Cronodes/more-bosses/wiki/Mysterious-Doll) when in contact with the [Hive Mind](https://github.com/Cronodes/more-bosses/wiki/Hive-Mind) and the [Possessed Skull][Loot Bag](https://github.com/Cronodes/more-bosses/wiki/Possessed-Skull)
 </details>
 <details>
   <summary>Give Command</summary>
