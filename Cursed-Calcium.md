@@ -1,10 +1,11 @@
 [[https://i.postimg.cc/vTdVcSPz/cursed-calcium.png]]
 
-Calcium straight from the Restless Soul. Looks cursed, probably shouldn't eat it. Seriously, don't.
+Calcium straight from the [Restless Soul](https://github.com/Cronodes/more-bosses/wiki/Restless-Soul). Looks cursed, probably shouldn't eat it. Seriously, don't.
 
 <details>
   <summary>How to Obtain</summary>
-Dropped from the Restless Soul's loot bag
+
+Dropped from the Restless Soul's [Loot Bag](https://github.com/Cronodes/more-bosses/wiki/Loot-Bag) 
 </details>
 <details>
   <summary>Miscellaneous</summary>
