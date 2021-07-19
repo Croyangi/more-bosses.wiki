@@ -4,7 +4,8 @@ The Pollinator is an excellent team supportive item. On right-click, summons a r
 
 <details>
   <summary>How to Obtain</summary>
-Dropped from the Queen Bee's loot bag
+
+Dropped from the Queen Bee's [Loot Bag](https://github.com/Cronodes/more-bosses/wiki/Loot-Bag)
 </details>
 <details>
   <summary>Miscellaneous</summary>
