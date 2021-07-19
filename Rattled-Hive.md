@@ -1,9 +1,10 @@
 [[https://i.postimg.cc/1XJ3sWb4/rattled-hive-1-png.png]]
 
-Bee's do not take lightly of someone disturbing their hive, especially if you wake the queen. On right-click, it summons the Queen Bee.
+Bee's do not take lightly of someone disturbing their hive, especially if you wake the queen. On right-click, it summons the [Queen Bee](https://github.com/Cronodes/more-bosses/wiki/Queen-Bee).
 
 <details>
   <summary>How to Obtain</summary>
+
 crafting recipe goes here 😳
 </details>
 <details>
