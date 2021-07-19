@@ -1,6 +1,6 @@
 This page lists every item in this datapack.
 
-* [Loot Bags](https://github.com/Cronodes/more-bosses/wiki/Loot-Bags) (Released on v0.8.0)
+* [Loot Bag](https://github.com/Cronodes/more-bosses/wiki/Loot-Bag) (Released on v0.8.0)
 
 **King Slime:**
 * [Boing Boots](https://github.com/Cronodes/more-bosses/wiki/Boing-Boots)
