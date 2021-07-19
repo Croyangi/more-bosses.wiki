@@ -1,6 +1,6 @@
 [[https://i.postimg.cc/nh9435sH/wispy.png]]
 
-Trapped for years in a cramped lantern, Wispy is your ghostly companion!
+Trapped for years in a cramped lantern, Wispy is now your ghostly companion!
 
 <details>
   <summary>How to Summon</summary>
