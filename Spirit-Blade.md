@@ -4,7 +4,8 @@ The Spirit Blade provides great utility during fights, as well as a passive spee
 
 <details>
   <summary>How to Obtain</summary>
-Dropped from the Restless Soul's loot bag
+
+Dropped from the Restless Soul's [Loot Bag](https://github.com/Cronodes/more-bosses/wiki/Loot-Bag)
 </details>
 <details>
   <summary>Miscellaneous</summary>
