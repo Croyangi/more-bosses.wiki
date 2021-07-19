@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/9Qr1GpfY/royal-crown-1-png.png]]
+[[https://i.postimg.cc/Y0Kt75Xp/royal-crown-1-png.png]]
 
 The Royal Crown is a royal heir passed down from slimes. On right-click, it summons the King Slime.
 
