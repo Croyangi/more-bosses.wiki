@@ -4,7 +4,8 @@ The Hive Rattle summons the one and only, Bruce, but with a tophat? On right-cli
 
 <details>
   <summary>How to Obtain</summary>
-Dropped from the Queen Bee's loot bag
+
+Dropped from the Queen Bee's [Loot Bag](https://github.com/Cronodes/more-bosses/wiki/Loot-Bag)
 </details>
 <details>
   <summary>Miscellaneous</summary>
