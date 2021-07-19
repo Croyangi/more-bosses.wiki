@@ -4,7 +4,8 @@ The Wisp in a Lantern is true to its name, it contains a... wisp in a lantern. O
 
 <details>
   <summary>How to Obtain</summary>
-Dropped from the Restless Soul's [Loot Bag](https://github.com/Cronodes/more-bosses/wiki/Loot-Bag)
+
+Dropped from the Restless Soul's [Loot Bag](https://github.com/Cronodes/more-bosses/wiki/Loot-Bag).
 </details>
 <details>
   <summary>Miscellaneous</summary>
