@@ -10,6 +10,6 @@ Summoned from the [King Slime](https://github.com/Cronodes/more-bosses/wiki/King
 
 <details>
   <summary>Miscellaneous</summary>
-The Minion Slime has 5 hearts, no matter the size
+The Minion Slime has 5 hearts, no matter the size.
 
 </details>
