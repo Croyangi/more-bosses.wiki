@@ -14,7 +14,7 @@ This page lists every entity in this datapack.
 * [Restless Leader](https://github.com/Cronodes/more-bosses/wiki/Restless-Leader)
 * [Restless Archer](https://github.com/Cronodes/more-bosses/wiki/Restless-Archer)
 * [Restless Berserker](https://github.com/Cronodes/more-bosses/wiki/Restless-Berserker)
-* [Soul Dragon](https://github.com/Cronodes/more-bosses/wiki/Soul-Dragon)
+* [Soul Dragon](https://github.com/Cronodes/more-bosses/wiki/Soul-Dragon) (Released on v0.8.0)
 
 **Queen Bee:**
 
