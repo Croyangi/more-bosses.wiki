@@ -28,7 +28,7 @@ Knockback Resistance: 100%/100%
 
 * Charging at the nearest player, the Queen Bee stops on impact.
 
-* The Queen Bee summons a Bee Drone. A deadly automated drone with the sole purpose of launching Homing Stingers.
+* The Queen Bee summons a Bee Drone, a deadly automated drone with the sole purpose of launching Homing Stingers.
 
 * Leaving a spill of honey to stop anyone dead in their tracks, the Queen Bee drops a pot of sticky honey.
 
