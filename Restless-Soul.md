@@ -39,15 +39,17 @@ Knockback Resistance: 50%/70%
 <details>
   <summary>Guide</summary>
 
-* The King Slime is too large to even approach, the only way to damage him is by long-range. Luckily, [Minion Slimes](https://github.com/Cronodes/more-bosses/wiki/Minion-Slime) drop arrows, excellent for restocking supplies.
+* Kill the minions as quickly as possible, you shouldn't let them build up.
 
-* The King Slime heals over time, so consistent damage is key.
+* Focus on the Restless Soul, the fight progressively increases in difficulty.
 
-* Unlike other bosses, the King Slime's minions should be avoided. The only minions you should kill are the [Springy Slimes](https://github.com/Cronodes/more-bosses/wiki/Springy-Slime).
+* Golden Apples or any form of healing is key to keep consistency during the fight.
 
-* Movement is key, you can easily get locked into a combo by the King Slime.
+* Keep on your feet, many attacks punish motionless.
 
-* Make sure to prepare an open space to fight in, being cornered is a death sentence.
+* Avoid being hit by the Restless Berserker, its attack is very punishing.
+
+* Make sure to prepare an open space to fight in, having open space is key to avoid zoning attacks.
 
 
 </details>
