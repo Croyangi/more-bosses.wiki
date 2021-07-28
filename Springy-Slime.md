@@ -1,6 +1,6 @@
 [[https://i.postimg.cc/J09dD8fF/minion-slime.png]]
 
-Literally just a slime, but more annoying? The Springy Slime is a leaping maniac, at the cost of a sturdy defense.
+Literally just a slime, but more annoying? The Springy Slime spurs an impressive leap, at the cost of a sturdy defense.
 
 <details>
   <summary>How to Summon</summary>
