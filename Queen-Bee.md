@@ -1,7 +1,7 @@
 [[https://i.postimg.cc/Pr1wwqm0/queen-bee.png]]
 [[https://i.postimg.cc/3N5w8gbN/queen-bossbar.png]]
 
-The Queen Bee is the queen is a distant mega-nest, and the central control of a hive mind that all bees are part of. While she is peaceful among her own kind, she isn't too friendly to outsiders, especially ones that go around breaking hives all day, in search of a little maggot.
+The Queen Bee is the queen of a distant mega-nest, and the central control of a hive mind. While she is peaceful among her own kind, she isn't too friendly to outsiders, especially ones that go around breaking hives all day.
 
 <details>
   <summary>How to Summon</summary>
