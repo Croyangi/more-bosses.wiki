@@ -33,7 +33,7 @@ Knockback Resistance: 50%/70%
 
 * The Restless Soul sprouts colossal bones that trap and encases the nearest player.
 
-* When the Restless Soul reaches its second phase, the [Soul Dragon](https://github.com/Cronodes/more-bosses/wiki/Soul-Dragon) awakens. Soaring to the nearest player, affecting them with Wither.
+* When the Restless Soul reaches its second phase, the [Soul Dragon](https://github.com/Cronodes/more-bosses/wiki/Soul-Dragon) awakens. Soaring to the nearest player, inflicting them with Wither.
 </details>
 
 <details>
