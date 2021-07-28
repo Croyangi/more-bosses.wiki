@@ -1,7 +1,7 @@
 [[https://i.postimg.cc/Pr1wwqm0/queen-bee.png]]
 [[https://i.postimg.cc/3N5w8gbN/queen-bossbar.png]]
 
-Punished to the Nether for his unspeakable sins, the Queen Bee isn't all too happy you woke him up. Spawned from the souls of the damned, he unleashes a flurry of powerful minions and zoning attacks.
+The Queen doesn't take lightly to be woken up. Face a buzzy battle with the Queen Bee, releasing her swarms of bees
 
 <details>
   <summary>How to Summon</summary>
