@@ -1,4 +1,4 @@
-[[https://i.postimg.cc/gc3Ws0Vd/restless-berserker.png]]
+[[https://i.postimg.cc/V6rbptYK/restless-berserker.png]]
 
 The Restless Bersker charges fearlessly into battle wielding his trusty axes. Caution is advised.
 <details>
