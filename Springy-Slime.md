@@ -11,4 +11,5 @@ Summoned from the [King Slime](https://github.com/Cronodes/more-bosses/wiki/King
 <details>
   <summary>Miscellaneous</summary>
 
+The Springy Slime has a singular heart, but that's if you hit him
 </details>
