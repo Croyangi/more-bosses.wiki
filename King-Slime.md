@@ -26,15 +26,15 @@ Knockback Resistance: 50%/70%
 <details>
   <summary>Attacks</summary>
 
-* Minion Slimes: Spawns 3 [Minion Slimes](https://github.com/Cronodes/more-bosses/wiki/Minion-Slime) of varying sizes
+* The King Slime summons 3 [Minion Slimes](https://github.com/Cronodes/more-bosses/wiki/Minion-Slime) of varying sizes.
 
-* Springy Slimes: Spawns a [Springy Slime](https://github.com/Cronodes/more-bosses/wiki/Springy-Slime)
+* The King Slime summons a leaping [Springy Slime](https://github.com/Cronodes/more-bosses/wiki/Springy-Slime).
 
-* Heal: The King Slime heals 5 hearts
+* The King Slime regenerates 5 hearts.
 
-* Leap: The King Slime leaps
+* The King Slime takes a monumental leap in the air.
 
-* Shrink and Expand: The King Slime shrinks down, expanding at the nearest player's location
+* The King Slime shrinks down, later expanding at the nearest player's location.
 </details>
 
 <details>
