@@ -10,5 +10,5 @@ Summoned from the [Restless Soul](https://github.com/Cronodes/more-bosses/wiki/R
 <details>
   <summary>Miscellaneous</summary>
 
-The Restless Archer has 10 hearts, having the least health out of the troops.
+The Restless Berserker has 10 hearts, having the least health out of the troops.
 </details>
