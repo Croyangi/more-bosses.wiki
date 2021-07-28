@@ -1,0 +1,14 @@
+[[https://i.postimg.cc/gc3Ws0Vd/restless-berserker.png]]
+
+The Restless Bersker charges fearlessly into battle wielding his trusty axes. Caution is advised.
+<details>
+  <summary>How to Summon</summary>
+
+Summoned from the [Restless Soul](https://github.com/Cronodes/more-bosses/wiki/Restless-Soul)
+</details>
+
+<details>
+  <summary>Miscellaneous</summary>
+
+The Restless Archer has 10 hearts, having the least health out of the troops.
+</details>
