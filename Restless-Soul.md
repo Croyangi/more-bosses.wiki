@@ -25,7 +25,7 @@ Knockback Resistance: 50%/70%
 
 * When too close to the Restless Soul, he summons a ring of fangs around him.
 
-* Rotating around the Restless Army, the Restless Soul summons the [Restless Leader](https://github.com/Cronodes/more-bosses/wiki/Restless-Leader), [Restless-Archer](https://github.com/Cronodes/more-bosses/wiki/Restless-Archer), and the [Restless Berserker](https://github.com/Cronodes/more-bosses/wiki/Restless-Berserker).
+* Rotating around the Restless Army, the Restless Soul summons the [Restless Leader](https://github.com/Cronodes/more-bosses/wiki/Restless-Leader), [Restless Archer](https://github.com/Cronodes/more-bosses/wiki/Restless-Archer), and the [Restless Berserker](https://github.com/Cronodes/more-bosses/wiki/Restless-Berserker).
 
 * Heal: The King Slime heals 5 hearts
 
