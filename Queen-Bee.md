@@ -1,29 +1,31 @@
 [[https://i.postimg.cc/Pr1wwqm0/queen-bee.png]]
 [[https://i.postimg.cc/3N5w8gbN/queen-bossbar.png]]
 
+the Queen Bee is the queen is a distant mega-nest, and the central control of a hive mind that all bees are part of. While she is peaceful among her own kind, she isn't too friendly to outsiders.. especially ones that go around breaking hives all day, in search of a little maggot.
 The Queen doesn't take lightly to be woken up. Face a buzzy battle with the Queen Bee, releasing her swarms of bees
 
 <details>
   <summary>How to Summon</summary>
-Use the Active Shattered Mirror</details>
+Use the Rattled Hive
+</details>
 
 <details>
   <summary>Summon Command</summary>
-/function mb:boss/restless_soul/technical/summon
+/function mb:boss/queen_bee/technical/summon
 </details>
 
 <details>
   <summary>Miscellaneous</summary>
 
-Health: 200 Hearts/250 Hearts
+Health: 150 Hearts/200 Hearts
 
-Knockback Resistance: 50%/70%
+Knockback Resistance: 100%/100%
 </details>
 
 <details>
   <summary>Attacks</summary>
 
-* When too close to the Restless Soul, he summons a ring of fangs around him.
+* The Queen Bee calls out a [Minion Bee](https://github.com/Cronodes/more-bosses/wiki/Restless-Archer)
 
 * Rotating around the Restless Army, the Restless Soul summons the [Restless Leader](https://github.com/Cronodes/more-bosses/wiki/Restless-Leader), [Restless Archer](https://github.com/Cronodes/more-bosses/wiki/Restless-Archer), and the [Restless Berserker](https://github.com/Cronodes/more-bosses/wiki/Restless-Berserker).
 
