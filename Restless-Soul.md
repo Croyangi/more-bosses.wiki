@@ -27,11 +27,13 @@ Knockback Resistance: 50%/70%
 
 * Rotating around the Restless Army, the Restless Soul summons the [Restless Leader](https://github.com/Cronodes/more-bosses/wiki/Restless-Leader), [Restless Archer](https://github.com/Cronodes/more-bosses/wiki/Restless-Archer), and the [Restless Berserker](https://github.com/Cronodes/more-bosses/wiki/Restless-Berserker).
 
-* Heal: The King Slime heals 5 hearts
+* The Restless Soul summons a Soul Storm, whirling vengeful spirits to give Wither to players.
 
-* Leap: The King Slime leaps
+* The Soul Ring homes in and targets the nearest player, eventually uprooting fangs.
 
-* Shrink and Expand: The King Slime shrinks down, expanding at the nearest player's location
+* The Restless Soul sprouts colossal bones that trap and encases the nearest player.
+
+* When the Restless Soul reaches its second phase, the [Soul Dragon](https://github.com/Cronodes/more-bosses/wiki/Soul-Dragon) awakens. Soaring to the nearest player, affecting them with Wither.
 </details>
 
 <details>
