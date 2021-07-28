@@ -24,7 +24,7 @@ Knockback Resistance: 100%/100%
 <details>
   <summary>Attacks</summary>
 
-* The Queen Bee calls out a [Minion Bee](https://github.com/Cronodes/more-bosses/wiki/Minion-Bee to sting and poison foes.)
+* The Queen Bee calls out a [Minion Bee](https://github.com/Cronodes/more-bosses/wiki/Minion-Bee) to sting and poison foes.
 
 * Charging at the nearest player, the Queen Bee stops on impact.
 
