@@ -1,6 +1,6 @@
 [[https://i.postimg.cc/BvN3x7HF/restless-archer.png]]
 
-The Restless Archer is a long-ranged menace, supporting from the sidelines. Although, they don't do quite well up close.
+The Restless Archer is a long-ranged menace, supporting from the sidelines. Although they don't do quite well up close.
 <details>
   <summary>How to Summon</summary>
 
