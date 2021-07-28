@@ -1,5 +1,8 @@
 This page lists every entity in this datapack.
 
+* [Wispy](https://github.com/Cronodes/more-bosses/wiki/Wispy) (Released on v0.8.0)
+* [Sir Bruce](https://github.com/Cronodes/more-bosses/wiki/Sir-Bruce) (Released on v0.8.0)
+
 **King Slime:**
 * [King Slime](https://github.com/Cronodes/more-bosses/wiki/King-Slime)
 * [Minion Slime](https://github.com/Cronodes/more-bosses/wiki/Minion-Slime)
@@ -7,9 +10,11 @@ This page lists every entity in this datapack.
 * [Prince Slime](https://github.com/Cronodes/more-bosses/wiki/Prince-Slime) (Released on v0.8.0)
 
 **Restless Soul:**
-* [Wispy](https://github.com/Cronodes/more-bosses/wiki/Wispy) (Released on v0.8.0)
+* [Restless Soul](https://github.com/Cronodes/more-bosses/wiki/Restless-Soul)
+* [Restless Leader](https://github.com/Cronodes/more-bosses/wiki/Restless-Leader)
+* [Restless Archer](https://github.com/Cronodes/more-bosses/wiki/Restless-Archer)
+* [Restless Berserker](https://github.com/Cronodes/more-bosses/wiki/Restless-Berserker)
 
 **Queen Bee:**
-* [Sir Bruce](https://github.com/Cronodes/more-bosses/wiki/Sir-Bruce) (Released on v0.8.0)
 
 **Herobrine:**
