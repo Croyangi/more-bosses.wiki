@@ -17,5 +17,8 @@ This page lists every entity in this datapack.
 * [Soul Dragon](https://github.com/Cronodes/more-bosses/wiki/Soul-Dragon) (Released on v0.8.0)
 
 **Queen Bee:**
+* [Queen Bee](https://github.com/Cronodes/more-bosses/wiki/Queen-Bee)
+* [Minion Bee](https://github.com/Cronodes/more-bosses/wiki/Minion-Bee)
+* [Bee Drone](https://github.com/Cronodes/more-bosses/wiki/Bee-Drone)
 
 **Herobrine:**
