@@ -8,7 +8,7 @@ The Active Shattered Mirror contains the souls of the damned. On right-click, it
 <details>
   <summary>How to Obtain</summary>
 
-image does here 😳
+[[https://i.postimg.cc/j5VW9sdP/shattered-mirror-recipe.png]]
 </details>
 <details>
   <summary>Miscellaneous</summary>
