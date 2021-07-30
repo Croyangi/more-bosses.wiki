@@ -5,7 +5,7 @@ The Royal Crown is a royal heir passed down from slimes. On right-click, it summ
 <details>
   <summary>How to Obtain</summary>
 
-image goes here 😳 
+[[https://i.postimg.cc/wvhtYS7P/royal-crown-recipe.png]]
 </details>
 <details>
   <summary>Miscellaneous</summary>
