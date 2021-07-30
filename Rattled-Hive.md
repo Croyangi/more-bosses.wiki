@@ -5,7 +5,7 @@ Bee's do not take lightly of someone disturbing their hive, especially if you wa
 <details>
   <summary>How to Obtain</summary>
 
-crafting recipe goes here 😳
+[[https://i.postimg.cc/dtSVpq53/rattled-hive-recipe.png]]
 </details>
 <details>
   <summary>Miscellaneous</summary>
