@@ -1,4 +1,4 @@
-This page lists every item in this datapack.
+This page lists every recipe in this datapack.
 
 
 * [Royal Crown](https://github.com/Cronodes/more-bosses/wiki/Royal-Crown)
